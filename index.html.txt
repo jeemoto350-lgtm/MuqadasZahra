@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lispstick | Premium Products</title>
+    <style>
+        body { font-family: sans-serif; margin: 0; }
+        header { background: #333; color: white; padding: 20px; text-align: center; }
+        .hero { 
+            background-color: #f4f4f4; 
+            padding: 100px 20px; 
+            text-align: center; 
+        }
+        .btn {
+            background: #d63384; /* Pink for lipstick vibe */
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .products { display: flex; justify-content: center; gap: 20px; padding: 50px; }
+        .card { border: 1px solid #ddd; padding: 20px; width: 200px; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>LISPSTICK</h1>
+        <nav>
+            <a href="#" style="color:white; margin: 0 10px;">Shop</a>
+            <a href="#" style="color:white; margin: 0 10px;">About</a>
+            <a href="#" style="color:white; margin: 0 10px;">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Make a Statement.</h2>
+        <p>The new collection is here.</p>
+        <br>
+        <a href="#" class="btn">Shop The Collection</a>
+    </section>
+
+    <section class="products">
+        <div class="card">
+            <h3>Product A</h3>
+            <p>$25.00</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="card">
+            <h3>Product B</h3>
+            <p>$25.00</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="card">
+            <h3>Product C</h3>
+            <p>$25.00</p>
+            <button>Add to Cart</button>
+        </div>
+    </section>
+
+</body>
+</html>
